@@ -63,6 +63,7 @@ nav:
       - Managed GeoChannel: MANAGED_SERVICE.md
   - Project:
       - Roadmap: ROADMAP.md
+      - Repository Review: REPOSITORY_REVIEW.md
       - Versioning and Compatibility: VERSIONING.md
       - Pre-Release Checklist: PRE_RELEASE_CHECKLIST.md
       - Release PR Checklist: RELEASE_PR_CHECKLIST.md
